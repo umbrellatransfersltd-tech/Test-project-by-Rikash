@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Umbrella Transfers</title>
+  <meta name="description" content="Travel tips, destination guides, and transfer advice from the Umbrella Transfers team." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">UT</div>
+        Umbrella Transfers
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer">Book a Transfer</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer" class="header-cta">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Blog Hero -->
+  <section class="blog-hero">
+    <div class="container">
+      <span class="eyebrow">Our Blog</span>
+      <h1>Travel Tips &amp; Destination Guides</h1>
+      <p>Expert advice, travel inspiration, and everything you need to know about getting around in style — from the Umbrella Transfers team.</p>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- Featured Post -->
+    <section class="featured-section">
+      <div class="container">
+        <p class="section-label">Featured Post</p>
+        <div id="featuredPost">
+          <!-- Skeleton loader -->
+          <div class="featured-card" style="pointer-events:none">
+            <div class="featured-image" style="background:#e5e7eb;animation:shimmer 1.4s infinite;"></div>
+            <div class="featured-body">
+              <div class="skeleton-line short"></div>
+              <div class="skeleton-line" style="height:22px;margin-bottom:14px;"></div>
+              <div class="skeleton-line medium"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Posts -->
+    <section class="posts-section">
+      <div class="container">
+        <p class="section-label">Latest Posts</p>
+        <div class="posts-grid" id="postsGrid">
+          <!-- Skeleton cards -->
+          <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line"></div><div class="skeleton-line medium"></div></div></div>
+          <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line"></div><div class="skeleton-line medium"></div></div></div>
+          <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line"></div><div class="skeleton-line medium"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <div class="logo-mark">UT</div>
+            <span>Umbrella Transfers</span>
+          </div>
+          <p>Reliable airport and city transfers worldwide. Comfortable vehicles, professional drivers, and on-time guarantees.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer" style="display:block">Book a Transfer</a>
+          <a href="blog.html" style="display:block">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>info@umbrellatransfers.com<br>Available 24/7 for bookings</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Umbrella Transfers. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Load post data first, then blog.js renders the cards -->
+  <script src="js/posts-data.js"></script>
+  <script src="js/blog.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

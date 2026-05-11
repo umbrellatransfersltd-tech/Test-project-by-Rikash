@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umbrella Transfers — Reliable Airport & City Transfers</title>
+  <meta name="description" content="Premium airport and city transfer services. Reliable, comfortable, and on time — every journey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .home-hero {
+      min-height: calc(100vh - 64px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--navy) 0%, #163252 100%);
+      text-align: center;
+      padding: 60px 24px;
+    }
+    .home-hero-inner { max-width: 620px; }
+    .home-logo-mark {
+      width: 72px; height: 72px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.4rem; color: var(--navy);
+      margin: 0 auto 32px;
+    }
+    .home-hero h1 {
+      color: var(--white);
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+    .home-hero p {
+      color: #94a3b8;
+      font-size: 1.1rem;
+      line-height: 1.75;
+      margin-bottom: 40px;
+    }
+    .home-cta { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">UT</div>
+        Umbrella Transfers
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer">Book a Transfer</a>
+        <a href="blog.html">Blog</a>
+        <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer" class="header-cta">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="home-hero">
+      <div class="home-hero-inner">
+        <div class="home-logo-mark">UT</div>
+        <h1>Travel in Comfort, Arrive with Confidence</h1>
+        <p>Premium airport and city transfer services available 24/7. Professional drivers, fixed prices, and zero surprises.</p>
+        <div class="home-cta">
+          <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Book a Transfer</a>
+          <a href="blog.html" class="btn btn-primary" style="background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2);">Read Our Blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <div class="logo-mark">UT</div>
+            <span>Umbrella Transfers</span>
+          </div>
+          <p>Reliable airport and city transfers worldwide. Comfortable vehicles, professional drivers, and on-time guarantees.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="https://umbrellatransfers.com" target="_blank" rel="noopener noreferrer" style="display:block">Book a Transfer</a>
+          <a href="blog.html" style="display:block">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>info@umbrellatransfers.com<br>Available 24/7 for bookings</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Umbrella Transfers. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/blog.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
